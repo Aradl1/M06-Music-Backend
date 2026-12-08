@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:3000/api/songs";
+const API_URL = "https://m06-music-backend.onrender.com/api/songs";
 
 document.addEventListener("DOMContentLoaded", loadSongs);
 
